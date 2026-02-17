@@ -1,3 +1,6 @@
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/fc80d1e5-b336-4966-aa12-05c308942cec" />
+
 Tri-Arch: A Unified Architecture for Classical, Photonic AI, and Quantum Computing
 
 Technical Whitepaper
